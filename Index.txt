@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAMS Aqua Farms</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background: #f0f8ff;
+            color: #333;
+        }
+        header {
+            background: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        header p {
+            font-size: 1.2rem;
+        }
+        nav {
+            background: #00b4d8;
+            display: flex;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            display: inline-block;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background: #0077b6;
+        }
+        section {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        .contact a {
+            color: #0077b6;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #0077b6;
+            color: white;
+        }
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>RAMS Aqua Farms</h1>
+        <p>Healthy Ornamental Fish, Straight from Our Farm</p>
+    </header>
+
+    <nav>
+        <a href="#about">About Us</a>
+        <a href="#farm-gallery">Farm Gallery</a>
+        <a href="#fish-gallery">Fish Gallery</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            For over 15 years, our family has nurtured a passion for raising beautiful ornamental fish.
+            Our farm is where we've perfected the art of cultivating healthy and vibrant fish, from tiny fry to magnificent adults.
+            We're proud to offer a wide selection, including the shimmering Goldfish, serene Angelfish, elegant Gouramis, and playful Tiger Barbs.
+            You'll also find a variety of Carps, Colour Tetras, and Shubunkin Goldfish, each one a testament to our dedication.
+            Our promise is simple: to bring a piece of our aquatic paradise to your home.
+        </p>
+    </section>
+
+    <section id="farm-gallery">
+        <h2>Farm Gallery</h2>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/400x250?text=Farm+1" alt="Farm Image 1">
+            <img src="https://via.placeholder.com/400x250?text=Farm+2" alt="Farm Image 2">
+            <img src="https://via.placeholder.com/400x250?text=Farm+3" alt="Farm Image 3">
+        </div>
+    </section>
+
+    <section id="fish-gallery">
+        <h2>Fish Gallery</h2>
+        <div class="gallery">
+            <img src="https://via.placeholder.com/400x250?text=Goldfish" alt="Goldfish">
+            <img src="https://via.placeholder.com/400x250?text=Angelfish" alt="Angelfish">
+            <img src="https://via.placeholder.com/400x250?text=Gouramis" alt="Gouramis">
+            <img src="https://via.placeholder.com/400x250?text=Tiger+Barbs" alt="Tiger Barbs">
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p><strong>Phone:</strong> <a href="https://wa.me/918838089012">+91 88380 89012</a> | <a href="https://wa.me/919941677000">+91 99416 77000</a></p>
+        <p><strong>Address:</strong> Athur road, Karanodai, Chennai 600 067</p>
+        <p>Bulk, Whole and retail orders please feel free to call us!</p>
+        <iframe src="https://maps.google.com/maps?q=Athur%20road%2C%20Karanodai%2C%20Chennai%20600%20067&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 RAMS Aqua Farms. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
